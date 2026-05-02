@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/plugins/NetcdfExtractor" >
+        <file>ocean.svg</file>
+    </qresource>
+</RCC>
